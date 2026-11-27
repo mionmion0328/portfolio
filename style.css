@@ -1,0 +1,172 @@
+/* ===== 全体・基本タグ ===== */
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f9f9f9;
+    color: #333333;
+    font-family: "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-top: 32px;
+    margin-bottom: 12px;
+}
+
+p,
+ul {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 1px solid #dddddd;
+}
+
+a {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    color: #e259ae;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: #fdf2f8;
+    border-color: #e259ae;
+}
+
+/* ===== レイアウト枠 ===== */
+.inner,
+main {
+    width: 100%;
+    box-sizing: border-box;
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+main {
+    flex: 1;
+}
+
+header {
+    background-color: #ffffff;
+    border-top: 4px solid #e259ae;
+    padding-top: 20px;
+    padding-bottom: 16px;
+}
+
+footer {
+    background-color: #ffffff;
+    border-top: 3px solid #e259ae;
+    padding-top: 16px;
+    padding-bottom: 20px;
+    margin-top: 40px;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* ===== パーツごとの装飾 ===== */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 16px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-content img {
+    width: 220px;
+    flex-shrink: 0;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.skill-list li {
+    display: inline-block;
+    align-items: center;
+    background-color: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 999px;
+    padding: 4px 14px;
+    margin: 0;
+    font-size: 14px;
+}
+
+.skill-list a {
+    border: none;
+    background-color: transparent;
+    padding: 0;
+}
+
+.work-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.work-card {
+    flex: 1 1 260px;
+    background-color: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 0;
+}
+
+.work-card h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 17px;
+}
+
+.work-card p:last-child {
+    margin-bottom: 0;
+}
+
+/* ===== レスポンシブ調整 ===== */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    .inner,
+    main {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .about-content img {
+        width: 100%;
+        max-width: 200px;
+    }
+}
